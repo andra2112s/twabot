@@ -1,0 +1,236 @@
+2025-10-29 13:29:49 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:29:49 | INFO     | __main__:main - NOF1.AI TRADING AGENT
+2025-10-29 13:29:49 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:29:49 | INFO     | __main__:main - LLM Provider: deepseek
+2025-10-29 13:29:49 | INFO     | __main__:main - LLM Model: deepseek-chat
+2025-10-29 13:29:49 | INFO     | __main__:main - Starting Capital: $10,000.00
+2025-10-29 13:29:49 | INFO     | __main__:main - Decision Interval: 5s
+2025-10-29 13:29:49 | INFO     | __main__:main - Assets: BTC, ETH, SOL, BNB, DOGE, XRP
+2025-10-29 13:29:49 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:29:49 | INFO     | llm_client:__init__ - Initialized LLM client: deepseek / deepseek-chat
+2025-10-29 13:29:49 | INFO     | trading_agent:__init__ - Trading agent initialized with $10,000.00
+2025-10-29 13:29:49 | INFO     | trading_agent:run - Starting trading agent...
+2025-10-29 13:29:49 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:29:49 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:29:49.792954
+2025-10-29 13:29:49 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=99977.72
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3433.64
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=143.06
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=581.82
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.14
+2025-10-29 13:29:49 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.64
+2025-10-29 13:29:49 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:29:49 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:29:49 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:30:01 | INFO     | llm_client:query - LLM decision: buy_to_enter XRP @ 0.65 confidence
+2025-10-29 13:30:01 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter XRP | Confidence: 0.65
+2025-10-29 13:30:01 | INFO     | trading_agent:run_decision_cycle - Justification: XRP shows strongest bullish momentum with RSI at 82.91 (approaching overbought but still rising), positive funding rate of 0.00004%, and clear uptrend from $0.60 to $0.63568. Position sized for 2.5% risk with 5x leverage targeting 10% upside.
+2025-10-29 13:30:01 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter XRP
+2025-10-29 13:30:01 | WARNING  | trading_agent:execute_decision - Position size $99.99 below minimum $500.0
+2025-10-29 13:30:01 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:30:01 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:30:06 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:30:06 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:30:06.791301
+2025-10-29 13:30:06 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=99977.72
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3433.64
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=143.06
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=581.82
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.14
+2025-10-29 13:30:06 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.64
+2025-10-29 13:30:06 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:30:06 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:30:06 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:30:15 | INFO     | llm_client:query - LLM decision: hold BTC @ 0.30 confidence
+2025-10-29 13:30:15 | INFO     | trading_agent:run_decision_cycle - Decision: hold BTC | Confidence: 0.30
+2025-10-29 13:30:15 | INFO     | trading_agent:run_decision_cycle - Justification: No clear edge in any coin. BTC RSI 59.93 neutral, funding slightly positive. ETH, SOL, BNB, DOGE oversold but weak momentum. XRP overbought (RSI 82.91) with positive funding. Waiting for clearer signals.
+2025-10-29 13:30:15 | INFO     | trading_agent:execute_decision - Executing decision: hold BTC
+2025-10-29 13:30:15 | INFO     | trading_agent:execute_decision - Holding current positions
+2025-10-29 13:30:15 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:30:15 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:30:20 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:30:20 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:30:20.108135
+2025-10-29 13:30:20 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=99977.72
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3433.64
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=143.06
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=581.82
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.14
+2025-10-29 13:30:20 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.64
+2025-10-29 13:30:20 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:30:20 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:30:20 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:30:29 | INFO     | llm_client:query - LLM decision: buy_to_enter XRP @ 0.65 confidence
+2025-10-29 13:30:29 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter XRP | Confidence: 0.65
+2025-10-29 13:30:29 | INFO     | trading_agent:run_decision_cycle - Justification: XRP shows strong bullish momentum with RSI at 82.91 (overbought but trending), positive funding rate of 0.00004, and consistent price increase from $0.60 to $0.63568. Position sized conservatively with 3x leverage targeting 5.4% upside and 4% downside risk.
+2025-10-29 13:30:29 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter XRP
+2025-10-29 13:30:29 | WARNING  | trading_agent:execute_decision - Position size $99.80 below minimum $500.0
+2025-10-29 13:30:29 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:30:29 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:30:34 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:30:34 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:30:34.798062
+2025-10-29 13:30:34 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=99977.72
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3433.64
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=143.06
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=581.82
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.14
+2025-10-29 13:30:34 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.64
+2025-10-29 13:30:34 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:30:34 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:30:34 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:30:44 | INFO     | llm_client:query - LLM decision: buy_to_enter XRP @ 0.65 confidence
+2025-10-29 13:30:44 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter XRP | Confidence: 0.65
+2025-10-29 13:30:44 | INFO     | trading_agent:run_decision_cycle - Justification: XRP shows strong bullish momentum with RSI(7) at 82.91 (overbought but trending), positive funding rate of 0.00004%, and consistent price appreciation from 0.6 to 0.63568. Position sized for 2.5% risk with 5x leverage targeting 5% upside.
+2025-10-29 13:30:44 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter XRP
+2025-10-29 13:30:44 | WARNING  | trading_agent:execute_decision - Position size $99.99 below minimum $500.0
+2025-10-29 13:30:44 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:30:44 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:30:49 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:30:49 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:30:49.599079
+2025-10-29 13:30:49 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=99977.72
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3433.64
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=143.06
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=581.82
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.14
+2025-10-29 13:30:49 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.64
+2025-10-29 13:30:49 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:30:49 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:30:49 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:30:58 | INFO     | llm_client:query - LLM decision: buy_to_enter XRP @ 0.65 confidence
+2025-10-29 13:30:58 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter XRP | Confidence: 0.65
+2025-10-29 13:30:58 | INFO     | trading_agent:run_decision_cycle - Justification: XRP shows strong bullish momentum with RSI at 82.91 (overbought but trending), positive funding rate of 0.00004, and consistent price rise from $0.60 to $0.63568. Position sized for 2% risk with 5x leverage targeting resistance at $0.67.
+2025-10-29 13:30:58 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter XRP
+2025-10-29 13:30:58 | WARNING  | trading_agent:execute_decision - Position size $99.80 below minimum $500.0
+2025-10-29 13:30:58 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:30:58 | INFO     | trading_agent:run - Completed 5 cycles, stopping
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - ================================================================================
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - FINAL TRADING STATISTICS
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - ================================================================================
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Starting Capital: $10,000.00
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Final Account Value: $10,000.00
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Total Return: 0.00%
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Sharpe Ratio: 0.00
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Peak Value: $10,000.00
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Max Drawdown: 0.00%
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - Open Positions: 0
+2025-10-29 13:30:58 | INFO     | trading_agent:print_final_stats - ================================================================================
+2025-10-29 13:33:00 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:33:00 | INFO     | __main__:main - NOF1.AI TRADING AGENT
+2025-10-29 13:33:00 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:33:00 | INFO     | __main__:main - LLM Provider: deepseek
+2025-10-29 13:33:00 | INFO     | __main__:main - LLM Model: deepseek-chat
+2025-10-29 13:33:00 | INFO     | __main__:main - Starting Capital: $10,000.00
+2025-10-29 13:33:00 | INFO     | __main__:main - Decision Interval: 5s
+2025-10-29 13:33:00 | INFO     | __main__:main - Assets: BTC, ETH, SOL, BNB, DOGE, XRP
+2025-10-29 13:33:00 | INFO     | __main__:main - ================================================================================
+2025-10-29 13:33:01 | INFO     | llm_client:__init__ - Initialized LLM client: deepseek / deepseek-chat
+2025-10-29 13:33:01 | INFO     | trading_agent:__init__ - Trading agent initialized with $10,000.00
+2025-10-29 13:33:01 | INFO     | trading_agent:run - Starting trading agent...
+2025-10-29 13:33:01 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:33:01 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:33:01.034036
+2025-10-29 13:33:01 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=101165.85
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3608.94
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=156.42
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=579.61
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.15
+2025-10-29 13:33:01 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.61
+2025-10-29 13:33:01 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:33:01 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:33:01 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:33:10 | INFO     | llm_client:query - LLM decision: hold BTC @ 0.40 confidence
+2025-10-29 13:33:10 | INFO     | trading_agent:run_decision_cycle - Decision: hold BTC | Confidence: 0.40
+2025-10-29 13:33:10 | INFO     | trading_agent:run_decision_cycle - Justification: No clear high-conviction setups. BTC shows neutral RSI (62.99) and flat MACD. ETH and SOL are overbought (RSI >70), BNB is oversold but weak momentum. Funding rates are mostly neutral. Waiting for clearer directional signals before entering positions.
+2025-10-29 13:33:10 | INFO     | trading_agent:execute_decision - Executing decision: hold BTC
+2025-10-29 13:33:10 | INFO     | trading_agent:execute_decision - Holding current positions
+2025-10-29 13:33:10 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:33:10 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:33:15 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:33:15 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:33:15.253855
+2025-10-29 13:33:15 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=101165.85
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3608.94
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=156.42
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=579.61
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.15
+2025-10-29 13:33:15 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.61
+2025-10-29 13:33:15 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:33:15 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:33:15 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:33:23 | INFO     | llm_client:query - LLM decision: buy_to_enter BNB @ 0.65 confidence
+2025-10-29 13:33:23 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter BNB | Confidence: 0.65
+2025-10-29 13:33:23 | INFO     | trading_agent:run_decision_cycle - Justification: BNB shows oversold conditions with RSI at 31.38, positive funding rate indicates bullish sentiment, price near EMA support with potential reversal. Position size calculated to risk ~0.4% of account with 2.6:1 reward-to-risk ratio.
+2025-10-29 13:33:23 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter BNB
+2025-10-29 13:33:23 | WARNING  | trading_agent:execute_decision - Position size $50.02 below minimum $500.0
+2025-10-29 13:33:23 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:33:23 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:33:28 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:33:28 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:33:28.340762
+2025-10-29 13:33:28 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=101165.85
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3608.94
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=156.42
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=579.61
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.15
+2025-10-29 13:33:28 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.61
+2025-10-29 13:33:28 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:33:28 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:33:28 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:33:36 | INFO     | llm_client:query - LLM decision: hold BTC @ 0.40 confidence
+2025-10-29 13:33:36 | INFO     | trading_agent:run_decision_cycle - Decision: hold BTC | Confidence: 0.40
+2025-10-29 13:33:36 | INFO     | trading_agent:run_decision_cycle - Justification: No clear edge across assets. BTC shows neutral RSI (62.99) and flat MACD. ETH and SOL are overbought (RSI >65), BNB oversold but weak momentum. Funding rates mixed. Waiting for clearer signals with defined risk-reward.
+2025-10-29 13:33:36 | INFO     | trading_agent:execute_decision - Executing decision: hold BTC
+2025-10-29 13:33:36 | INFO     | trading_agent:execute_decision - Holding current positions
+2025-10-29 13:33:36 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:33:36 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:33:41 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:33:41 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:33:41.877913
+2025-10-29 13:33:41 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=101165.85
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3608.94
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=156.42
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=579.61
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.15
+2025-10-29 13:33:41 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.61
+2025-10-29 13:33:41 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:33:41 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:33:41 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:33:51 | INFO     | llm_client:query - LLM decision: buy_to_enter BNB @ 0.65 confidence
+2025-10-29 13:33:51 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter BNB | Confidence: 0.65
+2025-10-29 13:33:51 | INFO     | trading_agent:run_decision_cycle - Justification: BNB shows oversold conditions with RSI at 31.38, positive funding rate indicates bullish sentiment, price near EMA support with potential reversal. Position sized for 1.5% account risk with 2.6:1 reward-to-risk ratio.
+2025-10-29 13:33:51 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter BNB
+2025-10-29 13:33:51 | WARNING  | trading_agent:execute_decision - Position size exceeds 40% of account
+2025-10-29 13:33:51 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:33:51 | INFO     | trading_agent:run - Waiting 5 seconds until next cycle...
+2025-10-29 13:33:56 | INFO     | trading_agent:run_decision_cycle - ================================================================================
+2025-10-29 13:33:56 | INFO     | trading_agent:run_decision_cycle - Starting decision cycle at 2025-10-29 13:33:56.319986
+2025-10-29 13:33:56 | INFO     | market_data:get_all_market_data - Fetching market data for 6 symbols
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for BTC: price=101165.85
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for ETH: price=3608.94
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for SOL: price=156.42
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for BNB: price=579.61
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for DOGE: price=0.15
+2025-10-29 13:33:56 | DEBUG    | market_data:get_all_market_data - Fetched data for XRP: price=0.61
+2025-10-29 13:33:56 | INFO     | trading_agent:run_decision_cycle - Account: $10000.00 | Return: 0.00% | Sharpe: 0.00
+2025-10-29 13:33:56 | INFO     | trading_agent:run_decision_cycle - Cash: $10000.00 | Positions: 0
+2025-10-29 13:33:56 | INFO     | trading_agent:run_decision_cycle - Querying LLM for trading decision...
+2025-10-29 13:34:06 | INFO     | llm_client:query - LLM decision: buy_to_enter BNB @ 0.65 confidence
+2025-10-29 13:34:06 | INFO     | trading_agent:run_decision_cycle - Decision: buy_to_enter BNB | Confidence: 0.65
+2025-10-29 13:34:06 | INFO     | trading_agent:run_decision_cycle - Justification: BNB shows oversold conditions with RSI(7) at 31.38, positive funding rate of 0.000026 indicating bullish sentiment, and price near recent lows. Position size calculated at $500 with 3x leverage targeting resistance at recent high of $589.97 with 1.8:1 reward-to-risk ratio.
+2025-10-29 13:34:06 | INFO     | trading_agent:execute_decision - Executing decision: buy_to_enter BNB
+2025-10-29 13:34:06 | WARNING  | trading_agent:execute_decision - Position size $99.93 below minimum $500.0
+2025-10-29 13:34:06 | INFO     | trading_agent:run_decision_cycle - Decision cycle completed
+2025-10-29 13:34:06 | INFO     | trading_agent:run - Completed 5 cycles, stopping
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - ================================================================================
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - FINAL TRADING STATISTICS
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - ================================================================================
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Starting Capital: $10,000.00
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Final Account Value: $10,000.00
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Total Return: 0.00%
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Sharpe Ratio: 0.00
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Peak Value: $10,000.00
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Max Drawdown: 0.00%
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - Open Positions: 0
+2025-10-29 13:34:06 | INFO     | trading_agent:print_final_stats - ================================================================================
